@@ -156,10 +156,16 @@ def check_members(members) -> None:
 
 
 def main() -> int:
-    check_site(load("site.json"))
-    check_projects(load("projects.json"))
-    check_news(load("news.json"))
-    check_members(load("members.json"))
+    checks = {
+        "site.json": check_site,
+        "projects.json": check_projects,
+        "news.json": check_news,
+        "members.json": check_members,
+    }
+    for name, check in checks.items():
+        data = load(name)
+        if data is not None:  # 讀不到或 JSON 壞掉時已經回報過，不再追加誤導的錯誤
+            check(data)
 
     if errors:
         print(f"發現 {len(errors)} 個問題：\n")
