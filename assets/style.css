@@ -20,6 +20,11 @@
   box-sizing: border-box;
 }
 
+/* 讓 hidden 屬性永遠有效，不被下面的 display: flex 蓋掉 */
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
