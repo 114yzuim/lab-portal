@@ -1,0 +1,20 @@
+{
+	admin off
+}
+
+:{$PORT:8080} {
+	root * /srv
+	encode zstd gzip
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options SAMEORIGIN
+	}
+
+	# 內容檔改了要馬上看得到，不讓瀏覽器快取
+	@data path /data/*
+	header @data Cache-Control "no-cache"
+
+	file_server
+}

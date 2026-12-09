@@ -1,0 +1,42 @@
+[
+  {
+    "title": "產業情報站",
+    "year": 2026,
+    "category": "AI 應用",
+    "team": ["〔成員〕", "〔成員〕"],
+    "summary": "自動蒐集產業新聞與判決資料，用 AI 整理成摘要、懶人圖與簡報，讓使用者快速掌握產業動態。",
+    "tags": ["RAG", "LLM", "FastAPI", "Railway"],
+    "image": "",
+    "links": {
+      "demo": "https://ciasmarttech.up.railway.app"
+    },
+    "order": 1
+  },
+  {
+    "title": "基金配置規劃系統",
+    "year": 2026,
+    "category": "金融科技",
+    "partner": "〔保經合作夥伴名稱〕",
+    "team": ["〔成員〕", "〔成員〕"],
+    "summary": "〔一到兩句介紹：幫保經業務員依客戶狀況產生基金配置建議與規劃書。〕",
+    "tags": ["金融科技", "AI 顧問"],
+    "image": "",
+    "links": {},
+    "order": 2
+  },
+  {
+    "title": "〔範例作品：請替換〕",
+    "year": 2025,
+    "category": "資料分析",
+    "team": ["〔成員 A〕", "〔成員 B〕"],
+    "summary": "這筆是格式範例：標題、年份、類別、成員、一兩句介紹、技術標籤、縮圖和連結。得獎的作品可以加上 award 欄位。",
+    "tags": ["Python", "視覺化"],
+    "award": "〔獎項名稱〕",
+    "image": "",
+    "links": {
+      "github": "https://github.com/",
+      "slides": "https://example.com/"
+    },
+    "order": 3
+  }
+]

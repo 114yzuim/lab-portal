@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 草稿期間不讓搜尋引擎收錄；正式上線前刪掉這行（見 README） -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>實驗室作品集</title>
+  <meta name="description" content="實驗室成員作品、最新消息與成員介紹">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23134e4a'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#projects">跳到作品</a>
+
+  <div id="draft-banner" class="draft-banner" hidden>
+    草稿預覽：目前內容為示意，尚未正式公開
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">L</span>
+        <span>
+          <span class="brand__name" data-bind="labName">實驗室</span>
+          <span class="brand__sub" data-bind="school"></span>
+        </span>
+      </a>
+      <nav aria-label="主選單">
+        <ul class="nav">
+          <li><a href="#projects">作品</a></li>
+          <li><a href="#news">最新消息</a></li>
+          <li><a href="#members">成員</a></li>
+          <li><a href="#about">關於</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main" id="about">
+          <p class="eyebrow" data-bind="labNameEn"></p>
+          <h1 data-bind="tagline">實驗室作品集</h1>
+          <div class="about" id="about-text"></div>
+
+          <div class="prof-card" id="prof-card" hidden>
+            <div class="avatar avatar--lg" id="prof-avatar"></div>
+            <div>
+              <p class="prof-card__name" id="prof-name"></p>
+              <p class="prof-card__title" id="prof-title"></p>
+              <p class="prof-card__contact" id="prof-contact"></p>
+            </div>
+          </div>
+
+          <p class="recruit" id="recruit" hidden></p>
+
+          <div class="stats">
+            <div><strong id="stat-projects">–</strong><span>件作品</span></div>
+            <div><strong id="stat-members">–</strong><span>位成員</span></div>
+          </div>
+        </div>
+
+        <aside class="news-panel" id="news" aria-labelledby="news-heading">
+          <h2 id="news-heading">最新消息</h2>
+          <ol class="news-list" id="news-list"></ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="projects-heading">作品</h2>
+          <div class="chips" id="project-filters" role="group" aria-label="依類別篩選"></div>
+        </div>
+        <div class="card-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="members" aria-labelledby="members-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="members-heading">成員</h2>
+        </div>
+        <div id="member-groups"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-text"></p>
+      <p class="muted">想把作品放上來？請看專案的 README「新增作品」說明。</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="container">這個網站需要啟用 JavaScript 才能顯示作品清單。</p>
+  </noscript>
+</body>
+</html>

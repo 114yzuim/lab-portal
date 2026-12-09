@@ -1,0 +1,28 @@
+[
+  {
+    "name": "〔成員姓名〕",
+    "group": "碩士班",
+    "role": "碩士班一年級",
+    "interests": "〔研究興趣，例如：RAG、LLM 應用〕",
+    "photo": "",
+    "links": {}
+  },
+  {
+    "name": "〔成員姓名〕",
+    "group": "大學部",
+    "role": "大學部四年級",
+    "interests": "〔研究興趣〕",
+    "photo": "",
+    "links": {
+      "github": "https://github.com/"
+    }
+  },
+  {
+    "name": "〔成員姓名〕",
+    "group": "大學部",
+    "role": "大學部三年級",
+    "interests": "〔研究興趣〕",
+    "photo": "",
+    "links": {}
+  }
+]
