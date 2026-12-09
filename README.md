@@ -11,6 +11,21 @@ data/members.json   成員
 images/             作品縮圖與成員照片
 ```
 
+網站：https://lab-portal-production.up.railway.app
+
+## 怎麼把作品放上來（不用裝任何軟體）
+
+全部在 GitHub 網頁上就能完成：
+
+1. **上傳縮圖**：進到 `images/` 資料夾 → 右上「Add file」→「Upload files」，拖進圖片。
+   GitHub 會提示你先 fork，照著按就好；最後選「Create a new branch… and start a pull request」。
+2. **加作品資料**：打開 `data/projects.json` → 點右上的鉛筆圖示編輯 → 照下面的格式加一筆
+   → 「Commit changes…」→「Propose changes」→「Create pull request」。
+3. PR 開出來後會自動檢查格式。看到紅色 ✗ 就點進去看哪裡要修；綠色 ✓ 就等管理員合併。
+4. 合併到 `main` 之後，Railway 會自動重新部署，一兩分鐘後網站就會更新。
+
+會用 git 的同學，照一般流程 fork → 改 → 發 PR 即可。送出前可以先在本機跑 `python scripts/validate.py` 檢查。
+
 ## 新增作品
 
 在 `data/projects.json` 的陣列裡加一筆：
@@ -63,9 +78,13 @@ python -m http.server 8080
 
 ## 部署（Railway）
 
-```powershell
-railway up --service lab-portal --detach
-```
+Railway 的 `lab-portal` 服務連著這個 repo 的 `main` 分支，合併 PR 或 push 到 `main` 就會自動部署，不需要手動操作。
+只改 `.github/`、`scripts/`、README 這類不影響網站的檔案也會觸發一次部署，無妨。
+
+## 管理員須知
+
+- 合併前看一下 PR 的截圖有沒有客戶資料或機密，合作廠商的作品要確認對方同意公開。
+- 格式檢查（GitHub Actions）沒過的 PR 不要合併。
 
 ## 正式公開前
 
