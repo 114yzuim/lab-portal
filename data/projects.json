@@ -38,5 +38,21 @@
       "slides": "https://example.com/"
     },
     "order": 3
+  },
+  {
+    "title": "道路車禍偵測與通報系統",
+    "year": 2026,
+    "category": "AI 應用",
+    "team": ["許芷瑜"],
+    "summary": "讓既有道路監視器自己看懂事故：偵測車輛與行人，自動判斷事故、讀出畫面上的地點與時間並描述涉事車輛，再自動通報監控中心。",
+    "tags": ["YOLOv8", "VLM", "Gemma", "LoRA", "FastAPI"],
+    "award": "第31屆專業實習&專題製作競賽展 專題第二名",
+    "image": "images/1121704-accident-detection.jpg",
+    "links": {
+      "website": "https://zx91601-a11y.github.io/1121704-accident-detection/",
+      "poster": "https://zx91601-a11y.github.io/1121704-accident-detection/poster.pdf",
+      "video": "https://youtu.be/F7giVJcSrTg"
+    },
+    "order": 3
   }
 ]
